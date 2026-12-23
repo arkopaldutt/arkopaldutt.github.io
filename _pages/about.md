@@ -21,7 +21,7 @@ social: true # includes social icons at the bottom of the page
 <p>I completed my PhD at MIT in the <a href="http://web.mit.edu/~cua/www/quanta/" target="_blank">Quanta Lab</a> at the Research Laboratory of Electronics, advised by <a href="http://feynman.mit.edu/ike/homepage/index.html" target="_blank">Isaac Chuang</a>. In the past, I was an undergraduate at IIT Bombay, and I have interned at IBM, Los Alamos National Laboratory, and Space Science Engineering Center.</p>
 
 <p>
-  <strong>Update (22-Dec-2026):<a href="/assets/pdf/ADS26_GI.pdf" target="_blank">Paper Alert!</a></strong>
+  <strong>Update (22-Dec-2026): <a href="/assets/pdf/ADS26_GI.pdf" target="_blank">Paper Alert!</a></strong>
   In joint work with Srinivasan Arunachalam and Louis Schatzki,
   we give a fixed-parameter tractable quantum algorithm for
   graph isomorphism on <i>n</i>-vertex graphs of maximum degree
